@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Debug\\Wave.h.obj",
+            "outputs": [
+                "C:\\Users\\andre\\OneDrive\\Área de Trabalho\\mestrado\\PCG\\PCG\\Project1\\Debug\\vc143.pdb",
+                "Debug\\",
+                "C:\\Users\\andre\\OneDrive\\Área de Trabalho\\mestrado\\PCG\\PCG\\Project1\\Debug\\Wave.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "src\\Wave.h",
+                    "source-path": "c:\\users\\andre\\onedrive\\área de trabalho\\mestrado\\pcg\\pcg\\project1\\src\\wave.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

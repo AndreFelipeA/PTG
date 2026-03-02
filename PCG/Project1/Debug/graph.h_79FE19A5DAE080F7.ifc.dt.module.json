@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Debug\\graph.obj",
+            "outputs": [
+                "Debug\\graph.h_79FE19A5DAE080F7.ifc.dt.module.json",
+                "Debug\\graph.h_79FE19A5DAE080F7.ifc.dt.d.json",
+                "Debug\\graph.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\andre\\OneDrive\\Área de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\graph.h",
+                    "source-path": "c:\\users\\andre\\onedrive\\área de trabalho\\mestrado\\pcg\\pcg\\project1\\src\\graph.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

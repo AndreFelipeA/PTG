@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Debug\\graph.h.obj",
+            "outputs": [
+                "C:\\Users\\andre\\OneDrive\\Área de Trabalho\\mestrado\\PCG\\PCG\\Project1\\Debug\\vc143.pdb",
+                "Debug\\",
+                "C:\\Users\\andre\\OneDrive\\Área de Trabalho\\mestrado\\PCG\\PCG\\Project1\\Debug\\graph.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "src\\graph.h",
+                    "source-path": "c:\\users\\andre\\onedrive\\área de trabalho\\mestrado\\pcg\\pcg\\project1\\src\\graph.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,150 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D42D5C69-06F8-4697-8DA7-1533537DF44E}|Project1\\Project1.vcxproj|C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Application.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D42D5C69-06F8-4697-8DA7-1533537DF44E}|Project1\\Project1.vcxproj|solutionrelative:Project1\\src\\Application.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42D5C69-06F8-4697-8DA7-1533537DF44E}|Project1\\Project1.vcxproj|C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Wave.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D42D5C69-06F8-4697-8DA7-1533537DF44E}|Project1\\Project1.vcxproj|solutionrelative:Project1\\src\\Wave.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42D5C69-06F8-4697-8DA7-1533537DF44E}|Project1\\Project1.vcxproj|C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Texture.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D42D5C69-06F8-4697-8DA7-1533537DF44E}|Project1\\Project1.vcxproj|solutionrelative:Project1\\src\\Texture.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42D5C69-06F8-4697-8DA7-1533537DF44E}|Project1\\Project1.vcxproj|C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\res\\Basic.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{D42D5C69-06F8-4697-8DA7-1533537DF44E}|Project1\\Project1.vcxproj|solutionrelative:Project1\\res\\Basic.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42D5C69-06F8-4697-8DA7-1533537DF44E}|Project1\\Project1.vcxproj|C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Shader.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D42D5C69-06F8-4697-8DA7-1533537DF44E}|Project1\\Project1.vcxproj|solutionrelative:Project1\\src\\Shader.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42D5C69-06F8-4697-8DA7-1533537DF44E}|Project1\\Project1.vcxproj|C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Wfc.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D42D5C69-06F8-4697-8DA7-1533537DF44E}|Project1\\Project1.vcxproj|solutionrelative:Project1\\src\\Wfc.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42D5C69-06F8-4697-8DA7-1533537DF44E}|Project1\\Project1.vcxproj|C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Wfc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D42D5C69-06F8-4697-8DA7-1533537DF44E}|Project1\\Project1.vcxproj|solutionrelative:Project1\\src\\Wfc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42D5C69-06F8-4697-8DA7-1533537DF44E}|Project1\\Project1.vcxproj|C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Grid3D.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D42D5C69-06F8-4697-8DA7-1533537DF44E}|Project1\\Project1.vcxproj|solutionrelative:Project1\\src\\Grid3D.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Application.cpp",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Application.cpp",
+              "RelativeDocumentMoniker": "Project1\\src\\Application.cpp",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Application.cpp",
+              "RelativeToolTip": "Project1\\src\\Application.cpp",
+              "ViewState": "AgIAALwAAAAAAAAAAAAAAMsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-15T21:30:43.43Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Basic.shader",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\res\\Basic.shader",
+              "RelativeDocumentMoniker": "Project1\\res\\Basic.shader",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\res\\Basic.shader",
+              "RelativeToolTip": "Project1\\res\\Basic.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-26T23:37:28.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Shader.cpp",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Shader.cpp",
+              "RelativeDocumentMoniker": "Project1\\src\\Shader.cpp",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Shader.cpp",
+              "RelativeToolTip": "Project1\\src\\Shader.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-26T23:34:46.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Grid3D.h",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Grid3D.h",
+              "RelativeDocumentMoniker": "Project1\\src\\Grid3D.h",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Grid3D.h",
+              "RelativeToolTip": "Project1\\src\\Grid3D.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-26T19:49:37.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Wfc.cpp",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Wfc.cpp",
+              "RelativeDocumentMoniker": "Project1\\src\\Wfc.cpp",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Wfc.cpp",
+              "RelativeToolTip": "Project1\\src\\Wfc.cpp",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAawKkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-18T02:37:29.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Wfc.h",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Wfc.h",
+              "RelativeDocumentMoniker": "Project1\\src\\Wfc.h",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Wfc.h",
+              "RelativeToolTip": "Project1\\src\\Wfc.h",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-18T02:37:42.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Wave.h",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Wave.h",
+              "RelativeDocumentMoniker": "Project1\\src\\Wave.h",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Wave.h",
+              "RelativeToolTip": "Project1\\src\\Wave.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-18T02:35:43.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Texture.cpp",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Texture.cpp",
+              "RelativeDocumentMoniker": "Project1\\src\\Texture.cpp",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Texture.cpp",
+              "RelativeToolTip": "Project1\\src\\Texture.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-18T02:44:06.764Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

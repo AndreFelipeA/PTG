@@ -1,0 +1,2 @@
+C:/Users/andre/OneDrive/Área de Trabalho/mestrado/PCG/PCG/Project1/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/andre/OneDrive/Área de Trabalho/mestrado/PCG/PCG/Project1/build/CMakeFiles/ZERO_CHECK.dir

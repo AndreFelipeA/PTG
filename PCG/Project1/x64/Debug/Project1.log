@@ -1,0 +1,2 @@
+﻿  Application.cpp
+C:\Users\andre\OneDrive\Área de Trabalho\mestrado\PCG\PCG\Project1\src\Application.cpp(1,10): error C1083: Não é possível abrir arquivo incluir: 'GLFW/glfw3.h': No such file or directory

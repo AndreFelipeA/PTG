@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Debug\\Wave.obj",
+            "outputs": [
+                "Debug\\Wave.h_C570BA982BC0040C.ifc.dt.module.json",
+                "Debug\\Wave.h_C570BA982BC0040C.ifc.dt.d.json",
+                "Debug\\Wave.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\andre\\OneDrive\\Área de Trabalho\\mestrado\\PCG\\PCG\\Project1\\src\\Wave.h",
+                    "source-path": "c:\\users\\andre\\onedrive\\área de trabalho\\mestrado\\pcg\\pcg\\project1\\src\\wave.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
